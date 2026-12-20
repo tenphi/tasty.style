@@ -105,7 +105,6 @@ const navigation = {
           items: [
             { label: 'Style properties', link: '/styles' },
             { label: 'Style language', link: '/dsl' },
-            { label: 'Style checklist', link: '/ai-agents' },
             { label: 'Typography', link: '/typography' },
             { label: 'Motion', link: '/motion' },
             { label: 'Interaction states', link: '/interactive-states' },
@@ -276,6 +275,8 @@ const config = defineDocsConfig({
   // The old introduction was the package README. Keep bookmarks to its sections.
   redirects: {
     '/introduction': '/',
+    // The style rules for agents now ship only inside the package.
+    '/ai-agents': '/agents',
     '/#installation': '/install',
     '/#1-write-a-component': '/react',
     '/#2-bring-in-your-design-system': '/vocabulary',
@@ -339,7 +340,9 @@ const config = defineDocsConfig({
         root: reference,
         glob: 'docs/*.md',
         base: 'docs',
-        exclude: ['docs/README.md'],
+        // `ai-agents.md` left the package after 3.26.4. Drop it from this
+        // list once the site is past that version.
+        exclude: ['docs/README.md', 'docs/ai-agents.md'],
       },
     ],
   },
