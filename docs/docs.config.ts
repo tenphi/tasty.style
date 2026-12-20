@@ -105,6 +105,7 @@ const navigation = {
           items: [
             { label: 'Style properties', link: '/styles' },
             { label: 'Style language', link: '/dsl' },
+            { label: 'Style checklist', link: '/ai-agents' },
             { label: 'Typography', link: '/typography' },
             { label: 'Motion', link: '/motion' },
             { label: 'Interaction states', link: '/interactive-states' },
@@ -127,7 +128,6 @@ const navigation = {
             { label: 'Static API', link: '/tasty-static' },
             { label: 'Extraction setup', link: '/tasty-static-setup' },
             { label: 'Server APIs', link: '/ssr' },
-            { label: 'Agent style rules', link: '/ai-agents' },
           ],
         },
         {
@@ -199,7 +199,7 @@ const config = defineDocsConfig({
     headerLinks: [
       {
         label: `Tasty ${version}`,
-        link: `https://github.com/tenphi/tasty/blob/v${version}/docs/llms.txt`,
+        link: `https://github.com/tenphi/tasty/releases/tag/v${version}`,
       },
       {
         label: 'Playground',
