@@ -1,5 +1,11 @@
 # Tasty Website & Showcase
 
+> [!WARNING]
+> **This repository is deprecated.** The website moved into the [Tasty repository](https://github.com/tenphi/tasty), in [`apps/website`](https://github.com/tenphi/tasty/tree/main/apps/website#readme), with its full history. [tasty.style](https://tasty.style) is built and deployed from there.
+>
+> - **Found a problem or have an idea?** [Open an issue in the Tasty repository](https://github.com/tenphi/tasty/issues).
+> - **The text below** describes the last version here and gets no updates.
+
 Official website and interactive showcase for [`@tenphi/tasty`](https://github.com/tenphi/tasty) — a styling engine for design systems. Tasty can generate CSS for any framework at build time and offers a component API for React.
 
 This project serves as both the public-facing landing page for Tasty and a production-grade demonstration of its capabilities: SSR with streaming, OKHST color theming via [`@tenphi/glaze`](https://github.com/tenphi/glaze), responsive state maps, sub-element styling, and more.
